@@ -50,4 +50,31 @@ REST API structure
 
 ## Implementation Plan
 
+Design 
+
+| Page               | Feature / Task                             | Difficulties | Time(days) | Sprints | Assignee                    | Challenge         |
+| ------------------ | ------------------------------------------ | ------------ | ---------- | ------- | --------------------------- | ----------------- |
+| Sign in            | authorization check                        | 2            | 1          | 4       | 유윤기                      |                   |
+|                    | sign in format                             | 1            | 1          | 2       | 최다슬                      |                   |
+| select feature     | main page format & redirect                | 1            | 1          | 2       | 최다슬                      |                   |
+| search tag         | show tags                                  | 1            | 1          | 2       | 이상목                      |                   |
+| search result      | show search result                         | 2            | 2          | 3       | 이상목                      |                   |
+| Crawling           | get cosmetic information from web          | 2            | 3          | 3       | 조애리                      |                   |
+| Budget             | set budget & product quantity              | 1            | 1          | 3       | 최다슬                      |                   |
+| Skin tone analysis | implement Machine Learning                 | 3            | 14         | 4       | 이상목,최다슬,조애리,유윤기 | use ML api        |
+|                    | result page display                        | 1            | 1          | 4       | 이상목                      |                   |
+|                    | photo upload format display                | 1            | 1          | 3       | 최다슬                      |                   |
+| Sale               | calendar api & display                     | 2            | 2          | 4       | 조애리                      | find calendar api |
+| My Page            | user information display                   | 1            | 1          | 4       | 유윤기                      |                   |
+|                    | Pop-up:modification                        | 1            | 1          | 4       | 유윤기                      |                   |
+| Questionnaire      | make format                                | 1            | 1          | 4       | 최다슬                      |                   |
+| CSS                | make things prettier                       | 2            | 14         | 2-6     | 이상목,최다슬,조애리,유윤기 | find CSS library  |
+| Sign up            | make new user according to questionnaire   | 2            | 2          | 4       | 조애리                      |                   |
+| Budget Result      | make algorithm to find optimal combination | 2            | 2          | 3       | 유윤기                      |                   |
+|                    |                                            |              |            |         |                             |                   |
+|                    |                                            |              |            |         |                             |                   |
+|                    |                                            |              |            |         |                             |                   |
+|                    |                                            |              |            |         |                             |                   |
+|                    |                                            |              |            |         |                             |                   |
+
 ## Testing Plan 
