@@ -13,7 +13,7 @@ COSMOS (Cosmetic, with the Miracle of Search)
 
 ### View
 
-**Image Will Be Uploaded**
+![image](https://user-images.githubusercontent.com/54849204/67094803-7c83c900-f1ef-11e9-9a88-aa45ac489d6f.png)
 
 1. Sign in page (/login)
   - Let a user sign in with their account.
