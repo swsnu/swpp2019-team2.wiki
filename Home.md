@@ -6,3 +6,5 @@ COSMOS
 
 ***
 ### [Requirement and Specification Document](https://github.com/swsnu/swpp2019-team2/wiki/Requirement-and-Specification)
+
+### [Design and Planning](https://github.com/swsnu/swpp2019-team2/wiki/Design-and-Planning)
