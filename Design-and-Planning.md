@@ -11,13 +11,93 @@ COSMOS (Cosmetic, with the Miracle of Search)
 
 ### View
 
+**Image Will Be Uploaded**
+
+1. Sign in page (/login)
+  - Let a user sign in with their account.
+  - If click sign up button, navigate to questionnaire page
+
+2. Questionnaire page (/signup)
+  - Let a user create a new account
+  - if the user clicks ‘sign up’ button, create a new account and navigate to sign in page.
+
+3. Mypage(/mypage)
+  - Show logined user’s information
+  - If the user clicks modification button, show popup that can change information.
+
+4. Main page(/main)
+  - Show each features’ button.
+  - When user click feature button, redirect into each features’ page.
+
+5. Searchtag page (/search)
+ - Show possible category product tag on left sidebar.
+ - When user select a category, show sub-tag related to that category.
+ - When user click search button with some sub-tag selected, show filtered products information on the page.
+ - Show back button which redirect into main page.
+
+6. BudgetSearch page (/budget)
+ - Show scroll bar which user can select possible budget.
+ - Show button that user can select quantity of cosmetics.
+ - When user click search button, show products filtered by category and budget on the page.
+ - Show back button which redirect into main page.
+
+7. Skin-tone analyze page (/skintone)
+ - User can upload their face picture.
+ - When user upload picture and press submit button, ML will start analyzing the picture.
+ - Analyzed result will show-up on the 8. result page.
+ - Show back button which redirect into main page.
+
+8. Skin-tone result page (/skintone/result)
+ - Result analyzed on the page 7 will show-up.
+ - When user presses a confirm button, popup will ask users whether they want to change information on mypage.
+
+9. Sale (/sale)
+ - Show calendar which show each brand’s sale information.
+
 ### Service
+
+#### User
+  - getUsers() : bring all user information from backend
+  - getUser(id) : bring specific user information from backend & make that user selectedUser
+  - putUser(id) : change attributes of selected user (logged_in, tone,etc)
+
+#### Product
+  - getAllCosmetics() : bring all cosmetic information from backend
+  - getCosmetic(id) : bring specific cosmetic information
 
 ### Deployment
 
 
 ## Design Details
-### Frontend Design
+### Frontend
+#### Frontend Design
+#### Frontend Components
+
+##### Search Tag
+- click_{category}()
+  - category : {facetag, skintag, liptag}
+  - When click button, show subtag related to selected category.
+ 
+- handleClick_{subCategory}()
+  - subCategory : {dry, oily, tone1, tone2, high, medium, low}
+  - save wannted option to search
+
+- Search()
+  - Show result corresponding to saved option
+
+##### Login
+- loginhandler()
+  - check if id & pw equal user information in DB, and if valid, let the user login else, show alert message.
+
+##### MainPage
+- logouthandler()
+  - let the user logout, and redirect into main page. 
+
+- {feature}handler()
+  - feature : {search, budget, sale, tone, sale, myPage}
+  - redirect into feature page.
+
+
 ### Backend Design
 REST API structure
 
