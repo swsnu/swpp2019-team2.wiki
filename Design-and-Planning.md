@@ -71,4 +71,20 @@ Design
 | CSS                | make things prettier                       | 2            | 14         | 2-6     | 이상목,최다슬,조애리,유윤기 | find CSS library  |
 | Sign up            | make new user according to questionnaire   | 2            | 2          | 4       | 조애리                      |                   |
 | Budget Result      | make algorithm to find optimal combination | 2            | 2          | 3       | 유윤기                      
+
 ## Testing Plan 
+
+#### Unit Test
+All components and modules are going to be tested. These tests should reach 90% coverage.
+
+React: Jest & Enzyme
+Django: Python unit test
+
+#### Functional Test
+All APIs are going to be tested. We are going to use calendar and Machine Learning API, so we will test these thoroughly. 
+
+React: Jest & Enzyme
+Django: Python 
+
+#### Integration Test
+Travis CI
