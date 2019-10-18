@@ -70,11 +70,5 @@ Design
 | Questionnaire      | make format                                | 1            | 1          | 4       | 최다슬                      |                   |
 | CSS                | make things prettier                       | 2            | 14         | 2-6     | 이상목,최다슬,조애리,유윤기 | find CSS library  |
 | Sign up            | make new user according to questionnaire   | 2            | 2          | 4       | 조애리                      |                   |
-| Budget Result      | make algorithm to find optimal combination | 2            | 2          | 3       | 유윤기                      |                   |
-|                    |                                            |              |            |         |                             |                   |
-|                    |                                            |              |            |         |                             |                   |
-|                    |                                            |              |            |         |                             |                   |
-|                    |                                            |              |            |         |                             |                   |
-|                    |                                            |              |            |         |                             |                   |
-
+| Budget Result      | make algorithm to find optimal combination | 2            | 2          | 3       | 유윤기                      
 ## Testing Plan 
