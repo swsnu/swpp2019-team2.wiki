@@ -8,6 +8,8 @@ COSMOS (Cosmetic, with the Miracle of Search)
 ## System Architecture
 
 ### Model
+![image](https://user-images.githubusercontent.com/29272754/67094461-dfc12b80-f1ee-11e9-85e4-85eb6aad6019.png)
+
 
 ### View
 
