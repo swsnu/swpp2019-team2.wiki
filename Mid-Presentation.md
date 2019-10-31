@@ -1,4 +1,4 @@
-SWPP_FALL 2019 Team2 “Cosmos” Mid Presentaion Demo Plan
+# SWPP_FALL 2019 Team2 “Cosmos” Mid Presentaion Demo Plan
 
 1. Login
 Frontend: using react JS and implemented the login format
