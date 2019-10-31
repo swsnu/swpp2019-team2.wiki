@@ -4,7 +4,7 @@
 Frontend: using react JS and implemented the login format
 Backend: using Django and implemented user information DB
 
-TEST:
+### TEST:
 (1) Authentication with user information that does not exist in user information DB.
 (2) Authentication with user information that exists in user information DB.
 (3) Register the new user with the wrong data format.
@@ -14,7 +14,7 @@ TEST:
 ## 2. Main Page
 The page that is shown when logged in, to access other detailed function pages
 
-TEST:
+### TEST:
 (1) Click the log-out button to logout
 (2) Click Tag-Searching button to redirect to the first implementation page - Tag Searching
 (3) Click Tag-Searching button to redirect to the second implementation page - Budget Searching
@@ -24,7 +24,7 @@ TEST:
 ## 3. Tag Searching
 The first implementation that searches the results of cosmetics using search tag
 
-TEST:
+### TEST:
 (1)	We are planning to show the demo only on “lip” section
 (2)	Click all the possible tag combination 
 (3)	Show the result
@@ -32,12 +32,12 @@ TEST:
 ## 4. Budget Search
 The second implementation that combines budget + search tag
 
-TEST:
+### TEST:
 (1)	Show that the user can pick a certain budget range & number of items
 
 ## 5. Tone Analysis
 The third implementation that uses ML and provides tone analysis
 
-TEST: 
+### TEST: 
 (1)	Show that we implemented image input & preview section
 
