@@ -96,9 +96,42 @@ COSMOS (Cosmetic, with the Miracle of Search)
   - let the user logout, and redirect into main page. 
 
 - {feature}handler()
-  - feature : {search, budget, sale, tone, sale, myPage}
+  - feature : {search, budget, sale, tone, sale, mypage}
   - redirect into feature page.
 
+##### BudgetSearch
+- logouthandler()
+  - let the user logout, and redirect into main page. 
+
+- mypagehandler()
+  - let the user redirect to mypage.
+
+- set_itemnum(event)
+  - set the number of items for budget search.
+
+- confirmHandler()
+  - when the user press the confirm button with no specific budget range, alert will pop up.
+  - when the user press the confirm button with specific budget rage & search tag, result will be shown. 
+
+- setbudget()
+  - when the user chooses the budget range, the budget range will be stored in the current state.
+
+- menuHandler()
+  - when the user presses 'back to main menu' button, this function will redirect to main page.
+
+##### SkinTone
+- logoutHandler()
+  - let the user logout, and redirect into main page. 
+
+- mypageHandler()
+  - let the user redirect to mypage.
+
+- fileinputHandler()
+  - save the url for the file input from the user. This file will be used for tone analysis.
+
+- submitHandler(event)
+  - send the file to backed & run ML.
+  - if there are no file, show an alert.
 
 ### Backend Design
 REST API structure
