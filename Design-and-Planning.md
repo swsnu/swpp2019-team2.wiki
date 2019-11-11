@@ -25,36 +25,37 @@ COSMOS (Cosmetic, with the Miracle of Search)
 
 3. Mypage(/mypage)
   - Show logined user’s information
-  - If the user clicks modification button, show popup that can change information.
+  - If the user clicks a modification button, show popup that can change information.
 
 4. Main page(/main)
   - Show each features’ button.
   - When user click feature button, redirect into each features’ page.
 
 5. Searchtag page (/search)
- - Show possible category product tag on left sidebar.
- - When user select a category, show sub-tag related to that category.
+ - Show possible category product tags.
+ - When user selects a category, show sub-tags related to that category.
  - When user click search button with some sub-tag selected, show filtered products information on the page.
  - Show back button which redirect into main page.
 
 6. BudgetSearch page (/budget)
- - Show scroll bar which user can select possible budget.
+ - Users can select a budget range with corresponding tags.
  - Show button that user can select quantity of cosmetics.
+ - Show the same tags that can be found at the tag-search page to specify categories.
  - When user click search button, show products filtered by category and budget on the page.
  - Show back button which redirect into main page.
 
-7. Skin-tone analyze page (/skintone)
- - User can upload their face picture.
- - When user upload picture and press submit button, ML will start analyzing the picture.
+7. Skin-tone analysis page (/skintone)
+ - Users can upload a picture that best shows their skin color.
+ - When a user upload a picture and press the submit button, ML will start analyzing the picture.
  - Analyzed result will show-up on the 8. result page.
  - Show back button which redirect into main page.
 
 8. Skin-tone result page (/skintone/result)
  - Result analyzed on the page 7 will show-up.
- - When user presses a confirm button, popup will ask users whether they want to change information on mypage.
+ - Show recommendable cosmetic products according to the previous analysis.
 
 9. Sale (/sale)
- - Show calendar which show each brand’s sale information.
+ - Shows sale information of several brands through a calendar.
 
 ### Service
 
