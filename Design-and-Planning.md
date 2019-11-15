@@ -15,7 +15,8 @@ COSMOS (Cosmetic, with the Miracle of Search)
 
 ### View
 
-![image](https://user-images.githubusercontent.com/54849204/67094803-7c83c900-f1ef-11e9-9a88-aa45ac489d6f.png)
+![brd](https://user-images.githubusercontent.com/54801015/68980228-3730d680-0843-11ea-9778-d89a1af583d9.png)
+
 
 1. Sign in page (/login)
   - Let a user sign in with their account.
