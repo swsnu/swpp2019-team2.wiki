@@ -5,10 +5,12 @@ COSMOS (Cosmetic, with the Miracle of Search)
 ### Document Revision History
 2019-10-18 Rev 1.0.0 Initial Version
 
+2019-11-16 Modified models
+
 ## System Architecture
 
 ### Model
-![image](https://user-images.githubusercontent.com/29272754/67094461-dfc12b80-f1ee-11e9-85e4-85eb6aad6019.png)
+![schema](https://user-images.githubusercontent.com/54801015/68979364-a8bb5580-0840-11ea-9716-76d14570e5e1.PNG)
 
 
 ### View
@@ -39,7 +41,7 @@ COSMOS (Cosmetic, with the Miracle of Search)
 
 6. BudgetSearch page (/budget)
  - Users can select a budget range with corresponding tags.
- - Show button that user can select quantity of cosmetics.
+ - Show range input that adjusts a number of cosmetics.
  - Show the same tags that can be found at the tag-search page to specify categories.
  - When user click search button, show products filtered by category and budget on the page.
  - Show back button which redirect into main page.
@@ -83,7 +85,7 @@ COSMOS (Cosmetic, with the Miracle of Search)
  
 - handleClick_{subCategory}()
   - subCategory : {dry, oily, tone1, tone2, high, medium, low}
-  - save wannted option to search
+  - save wanted option to search
 
 - Search()
   - Show result corresponding to saved option
@@ -110,12 +112,15 @@ COSMOS (Cosmetic, with the Miracle of Search)
 - set_itemnum(event)
   - set the number of items for budget search.
 
-- confirmHandler()
-  - when the user press the confirm button with no specific budget range, alert will pop up.
-  - when the user press the confirm button with specific budget rage & search tag, result will be shown. 
-
 - setbudget()
   - when the user chooses the budget range, the budget range will be stored in the current state.
+
+- confirmHandler()
+  - when the user press the confirm button with no specific budget range, alert will pop up.
+  - when the user press the confirm button with specific budget rage & search tag, call handleClick()
+
+- handleClick()
+  - show results that match given budget range and number of items 
 
 - menuHandler()
   - when the user presses 'back to main menu' button, this function will redirect to main page.
@@ -140,8 +145,8 @@ REST API structure
 
 | Model      | API                         | GET                                                      | POST                   | PUT                                       | DELETE |
 | ---------- | --------------------------- | -------------------------------------------------------- | ---------------------- | ----------------------------------------- | ------ |
-| User       | /api/user                   | get all user information                                 | create user            | X                                         | X      |
-|            | /api/user/:id               | get specific user                                        | X                      | update user                               | X      |
+| User       | /api/signin/                   | X                       | Sign in (Log in)           | X                                         | X      |
+|            | /api/signup/             | X                                       | Sign up (new account)                      | update user information                            | X      |
 | SkinCare   | /api/cosmetics/skincare     | Get all skincare cosmetic information                    | X                      | X                                         | X      |
 |            | /api/cosmetics/skincare/:id | Get specifit skincare cosmetic information               | X                      | X                                         | X      |
 | Base       | /api/cosmetics/base         | Get all base cosmetic information                        | X                      | X                                         | X      |
@@ -150,7 +155,7 @@ REST API structure
 |            | /api/cosmetics/blusher/:id  | Get specifit blusher cosmetic information                | X                      | X                                         | X      |
 | EyeShadow  | /api/cosmetics/shadow       | Get all eyeshadow cosmetic information                   | X                      | X                                         | X      |
 |            | /api/cosmetics/shadow/:id   | Get specifit eyeshadow cosmetic information              | X                      | X                                         | X      |
-| Lip        | /api/cosmetics/lip          | Get all lip cosmetic information                         | X                      | X                                         | X      |
+| Lip        | /api/cosmetics/lip/${searchResult}          | Get a list of filtered lip cosmetics     | X                      | X                                         | X      |
 |            | /api/cosmetics/lip/:id      | Get specifit lip cosmetic information                    | X                      | X                                         | X      |
 | Liner      | /api/cosmetics/liner        | Get all eyeliner cosmetic information                    | X                      | X                                         | X      |
 |            | /api/cosmetics/liner/:id    | Get specifit eyeliner cosmetic information               | X                      | X                                         | X      |
