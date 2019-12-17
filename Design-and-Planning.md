@@ -145,18 +145,19 @@ COSMOS (Cosmetic, with the Miracle of Search)
 
 ##### SkinTone
 
-- logoutHandler()
-  - let the user logout, and redirect into main page. 
-
-- mypageHandler()
-  - let the user redirect to mypage.
+- capture() & saveImage()
+  - capture the webcam, and let the user save the image locally
 
 - fileinputHandler()
-  - save the url for the file input from the user. This file will be used for tone analysis.
+  - save the url for the file input from the user. This url will be used to show the preview of the picture.
 
 - submitHandler(event)
-  - send the file to backed & run ML.
+  - send the file & user nickname to backed and run analysis.
   - if there are no file, show an alert.
+
+- runAnalysis(nickname)
+  - run the analysis on the file that corresponds to the user nickname.
+
 
 ### Backend Design
 
