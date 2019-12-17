@@ -140,6 +140,15 @@ COSMOS (Cosmetic, with the Miracle of Search)
 - handleClick()
   - show results that match given budget range and number of items 
 
+- handleChange()
+  - handle changes of budget range selection
+
+- handleReset()
+  - reset the list of product combinations so that page can be cleared 
+
+- findUrl()
+  - generate url with chosen product tags and send the url as a parameter for axios function
+
 - menuHandler()
   - when the user presses 'back to main menu' button, this function will redirect to main page.
 
@@ -158,6 +167,13 @@ COSMOS (Cosmetic, with the Miracle of Search)
 - runAnalysis(nickname)
   - run the analysis on the file that corresponds to the user nickname.
 
+##### Sale Information
+
+- handleChange()
+  - let the user select a brand of which the user wants to find sale(event) information through dropdown menu
+
+- onSelectEvent()
+  - show corresponding information about specific brand through modal popup when user click label on the calendar
 
 ### Backend Design
 
