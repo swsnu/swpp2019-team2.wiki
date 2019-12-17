@@ -67,7 +67,14 @@ COSMOS (Cosmetic, with the Miracle of Search)
 
   - getUsers() : bring all user information from backend
   - getUser(id) : bring specific user information from backend & make that user selectedUser
-  - putUser(id) : change attributes of selected user (logged_in, tone,etc)
+  - putUser(preferColor, preferBase, preferBrand) : change attributes of selected user (prefer color, prefer brand,etc)
+  - authStart() : one of login processes, set error and loading attribute when starting login
+  - authSuccess() : one of login processes, set error to null, loading to false and receive the token if login successed
+  - authFail() : one of login processes, set loading to false and receive the error if login failed
+  - authLogin(username, password) : submit user information like username, password for sign in
+  - logout() : remove elements from local storage for logout
+  - authSignup(username, email, password) : submit user information like username, password, email for sign up
+  - authCheckState() : for confirm whether the user signed in on each page
 
 #### Product
 
