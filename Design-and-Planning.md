@@ -19,29 +19,19 @@ COSMOS (Cosmetic, with the Miracle of Search)
 
 ![brd](https://user-images.githubusercontent.com/54849204/70985275-39ff3f80-20ff-11ea-995b-7e51c58fe876.png)
 
-
 1. Sign in page (/login)
    - Let a user sign in with their account.
-   - If click sign up button, navigate to questionnaire page
+   - If click sign up button, navigate to search page
 
 2. Questionnaire page (/signup)
    - Let a user create a new account
    - if the user clicks ‘sign up’ button, create a new account and navigate to sign in page.
 
-3. Mypage(/mypage)
-   - Show logined user’s information
-   - If the user clicks a modification button, show popup that can change information.
-
-4. Main page(/main)
-   - Show each features’ button.
-   - When user click feature button, redirect into each features’ page.
-
-5. Searchtag page (/search)
+3. Searchtag page (/search)
 
  - Show possible category product tags.
  - When user selects a category, show sub-tags related to that category.
  - When user click search button with some sub-tag selected, show filtered products information on the page.
- - Show back button which redirect into main page.
 
 6. BudgetSearch page (/budget)
 
@@ -49,18 +39,17 @@ COSMOS (Cosmetic, with the Miracle of Search)
  - Show range input that adjusts a number of cosmetics.
  - Show the same tags that can be found at the tag-search page to specify categories.
  - When user click search button, show products filtered by category and budget on the page.
- - Show back button which redirect into main page.
 
 7. Skin-tone analysis page (/skintone)
 
  - Users can upload a picture that best shows their skin color.
+ - Users can also take pictures with their webcam.
  - When a user upload a picture and press the submit button, ML will start analyzing the picture.
- - Analyzed result will show-up on the 8. result page.
- - Show back button which redirect into main page.
+ - Analyzed result will show-up on the result page.
 
 8. Skin-tone result page (/skintone/result)
 
- - Result analyzed on the page 7 will show-up.
+ - Result analyzed will show-up.
  - Show recommendable cosmetic products according to the previous analysis.
 
 9. Sale (/sale)
