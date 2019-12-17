@@ -23,38 +23,43 @@ COSMOS (Cosmetic, with the Miracle of Search)
    - Let a user sign in with their account.
    - If click sign up button, navigate to search page
 
-2. Questionnaire page (/signup)
+2. Sign up page (/signup)
    - Let a user create a new account
-   - if the user clicks ‘sign up’ button, create a new account and navigate to sign in page.
+   - if the user clicks ‘sign up’ button, create a new account and navigate to search page.
 
 3. Searchtag page (/search)
 
  - Show possible category product tags.
  - When user selects a category, show sub-tags related to that category.
  - When user click search button with some sub-tag selected, show filtered products information on the page.
+ - Provide '나만의 상점' feature, which shows items that correspond to user's preference settings in mypage.
 
-6. BudgetSearch page (/budget)
+4. BudgetSearch page (/budget)
 
  - Users can select a budget range with corresponding tags.
  - Show range input that adjusts a number of cosmetics.
  - Show the same tags that can be found at the tag-search page to specify categories.
  - When user click search button, show products filtered by category and budget on the page.
 
-7. Skin-tone analysis page (/skintone)
+5. Skin-tone analysis page (/skintone)
 
  - Users can upload a picture that best shows their skin color.
  - Users can also take pictures with their webcam.
  - When a user upload a picture and press the submit button, ML will start analyzing the picture.
  - Analyzed result will show-up on the result page.
 
-8. Skin-tone result page (/skintone/result)
+6. Skin-tone result page (/skintone/result)
 
  - Result analyzed will show-up.
  - Show recommendable cosmetic products according to the previous analysis.
 
-9. Sale (/sale)
+7. Sale (/sale)
 
  - Shows sale information of several brands through a calendar.
+
+8. Mypage (/mypage)
+ - Shows Personal Information
+ - Select Color/Skin Color/Brand preferations
 
 ### Service
 
