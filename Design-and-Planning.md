@@ -65,8 +65,8 @@ COSMOS (Cosmetic, with the Miracle of Search)
 
 #### User
 
-  - getUsers() : bring all user information from backend
-  - getUser(id) : bring specific user information from backend & make that user selectedUser
+  - getUser(user) : bring specific user basic information from backend (username, password, email)
+  - getUser2(user) : bring specific user additional information from backend (prefer color, prefer base, etc)
   - putUser(preferColor, preferBase, preferBrand) : change attributes of selected user (prefer color, prefer brand,etc)
   - authStart() : one of login processes, set error and loading attribute when starting login
   - authSuccess() : one of login processes, set error to null, loading to false and receive the token if login successed
@@ -76,9 +76,15 @@ COSMOS (Cosmetic, with the Miracle of Search)
   - authSignup(username, email, password) : submit user information like username, password, email for sign up
   - authCheckState() : for confirm whether the user signed in on each page
 
+#### ML
+
+  - sendImage(image) : send username and image to make a new object 
+  - runAnalysis(userID) : send username to backend and choose latest object and implement tone analysis. At the last bring the response dict from backend
+
+
 #### Product
 
-  - getManyProducts(url1, url2, url3, url4, url5) : bring all cosmetic information from backend
+  - getManyProducts(url1, url2, url3, url4, url5) : bring specific cosmetic information from budget search
   - getProducts(searchQuery) : bring specific cosmetic information
 
 ### Deployment
