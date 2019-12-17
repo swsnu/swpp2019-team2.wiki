@@ -93,29 +93,34 @@ COSMOS (Cosmetic, with the Miracle of Search)
 
 ##### Search Tag
 
-- click_{category}()
-  - category : {facetag, skintag, liptag}
-  - When click button, show subtag related to selected category.
-- handleClick_{subCategory}()
-  - subCategory : {dry, oily, tone1, tone2, high, medium, low}
-  - save wanted option to search
 - myStoreHandler()
   - when Click button, check login & myInfo state and show result based on user preference
-- Search()
+- search()
+  - check all checkbox option and send request
   - Show result corresponding to saved option
 - onResize(), onScroll()
   - Change selection-category area size and position for fixed position of search category
+- getCategory(id)
+  - Id: one of cheek, lip, base
+  - return selection-category component corresponding to id(option)
+  - return different structure by category structure
 
 ##### Login
 
 - loginhandler()
   - check if id & pw equal user information in DB, and if valid, let the user login else, show alert message.
 
-##### MainPage
+##### MyPage
 
-- logouthandler()
-  - let the user logout, and redirect into main page. 
+- confirmHandler()
+  - save modified user information
+- changeBrand()
+  - check changebrand event called, and save info in local storage
 
+##### Header
+
+- logout()
+  - let the user logout, and redirect into main page if user is in page which needs login
 - {feature}handler()
   - feature : {search, budget, sale, tone, sale, mypage}
   - redirect into feature page.
