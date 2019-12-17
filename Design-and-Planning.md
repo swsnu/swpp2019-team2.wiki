@@ -80,6 +80,7 @@ COSMOS (Cosmetic, with the Miracle of Search)
 
   - sendImage(image) : send username and image to make a new object 
   - runAnalysis(userID) : send username to backend and choose latest object and implement tone analysis. At the last bring the response dict from backend
+  - getAnalysisResult() : bring the tone analysis result from backend
 
 
 #### Product
