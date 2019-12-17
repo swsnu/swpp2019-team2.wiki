@@ -12,7 +12,7 @@ COSMOS (Cosmetic, with the Miracle of Search)
 
 ### Model
 
-![schema](https://user-images.githubusercontent.com/54801015/68979364-a8bb5580-0840-11ea-9716-76d14570e5e1.PNG)
+<img width="760" alt="스크린샷 2019-12-17 오후 9 07 03" src="https://user-images.githubusercontent.com/54801015/70994413-881d3e80-2111-11ea-8241-c4a7d64fc323.png">
 
 
 ### View
