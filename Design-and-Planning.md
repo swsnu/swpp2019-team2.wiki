@@ -78,8 +78,8 @@ COSMOS (Cosmetic, with the Miracle of Search)
 
 #### Product
 
-  - getAllCosmetics() : bring all cosmetic information from backend
-  - getCosmetic(id) : bring specific cosmetic information
+  - getManyProducts(url1, url2, url3, url4, url5) : bring all cosmetic information from backend
+  - getProducts(searchQuery) : bring specific cosmetic information
 
 ### Deployment
 
